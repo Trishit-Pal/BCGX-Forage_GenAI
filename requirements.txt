@@ -1,0 +1,4 @@
+pandas>=1.4.0
+python-dotenv>=1.0.0
+httpx>=0.24.0
+streamlit>=1.30.0
